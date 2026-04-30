@@ -1,0 +1,79 @@
+
+page {
+	background-color: #f8f8f8;
+}
+.list-container {
+	min-height: 100vh;
+}
+
+/* 话题头部 - 电影质感设计 */
+.topic-header {
+	height: 480rpx;
+	background-size: cover;
+	background-position: center;
+	position: relative;
+}
+.topic-mask {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	background: rgba(0, 0, 0, 0.4); /* 暗化遮罩 */
+	-webkit-backdrop-filter: blur(2px);
+	        backdrop-filter: blur(2px); /* 轻微模糊 */
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.topic-content {
+	text-align: center;
+	color: #ffffff;
+	padding: 0 40rpx;
+}
+.topic-tag {
+	font-size: 44rpx;
+	font-weight: bold;
+	margin-bottom: 20rpx;
+	text-shadow: 0 2rpx 10rpx rgba(0,0,0,0.5);
+}
+.topic-stats {
+	font-size: 26rpx;
+	opacity: 0.9;
+}
+.stats-num {
+	font-size: 32rpx;
+	font-weight: bold;
+	margin-right: 4rpx;
+}
+.edit-tip {
+	margin-top: 30rpx;
+	font-size: 22rpx;
+	background: rgba(255,255,255,0.2);
+	padding: 6rpx 20rpx;
+	border-radius: 20rpx;
+	display: inline-block;
+}
+
+/* 列表区域 */
+.list-content {
+	position: relative;
+	top: -30rpx; /* 列表向上微调，压住header边缘，增加设计感 */
+	background: #f8f8f8;
+	border-radius: 30rpx 30rpx 0 0;
+	padding: 30rpx 0;
+}
+.section-title {
+	padding: 10rpx 30rpx 20rpx;
+	font-size: 32rpx;
+	font-weight: bold;
+	color: #333;
+}
+.load-more-tip {
+	text-align: center;
+	padding: 40rpx 0;
+	font-size: 24rpx;
+	color: #bbb;
+}
+.moment-wrapper {
+	/* 给动态组件加一点间距 */
+}
+

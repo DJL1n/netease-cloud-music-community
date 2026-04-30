@@ -1,0 +1,278 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 页面基础背景色 */
+page {
+	background-color: #f8f9fb;
+}
+.activity-list-root {
+	padding: 30rpx;
+}
+/* 卡片整体样式 */
+.activity-card {
+	background-color: #ffffff;
+	border-radius: 24rpx;
+	display: flex;
+	padding: 24rpx;
+	margin-bottom: 30rpx;
+	box-shadow: 0 8rpx 24rpx rgba(0, 0, 0, 0.04);
+	transition: -webkit-transform 0.2s cubic-bezier(0.25, 0.8, 0.25, 1);
+	transition: transform 0.2s cubic-bezier(0.25, 0.8, 0.25, 1);
+	transition: transform 0.2s cubic-bezier(0.25, 0.8, 0.25, 1), -webkit-transform 0.2s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+.activity-card:active {
+	-webkit-transform: scale(0.98);
+	        transform: scale(0.98);
+}
+/* 海报容器 */
+.poster-box {
+	position: relative;
+	width: 200rpx;
+	height: 280rpx;
+	flex-shrink: 0;
+}
+.poster-image {
+	width: 100%;
+	height: 100%;
+	border-radius: 16rpx;
+	background-color: #f0f0f0;
+}
+/* 海报上的标签 */
+.status-tag {
+	position: absolute;
+	top: 12rpx;
+	left: 12rpx;
+	background: rgba(0, 0, 0, 0.55);
+	color: #ffffff;
+	font-size: 20rpx;
+	padding: 4rpx 12rpx;
+	border-radius: 8rpx;
+	-webkit-backdrop-filter: blur(4px);
+	        backdrop-filter: blur(4px);
+}
+/* 文字信息容器 */
+.info-box {
+	flex: 1;
+	margin-left: 28rpx;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+.name-text {
+	font-size: 32rpx;
+	font-weight: bold;
+	color: #1a1a1a;
+	line-height: 1.4;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+	overflow: hidden;
+}
+.meta-info {
+	margin: 10rpx 0;
+}
+.meta-item {
+	display: flex;
+	align-items: center;
+	font-size: 24rpx;
+	color: #999;
+	margin-bottom: 6rpx;
+}
+.meta-icon {
+	margin-right: 8rpx;
+	font-size: 24rpx;
+}
+.text-cut {
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	max-width: 380rpx;
+}
+/* 按钮容器 */
+.action-bar {
+	display: flex;
+	justify-content: flex-end;
+}
+/* 按钮：默认态（渐变红） */
+.btn-join {
+	background: linear-gradient(135deg, #ff4d4f, #ff7875);
+	color: #ffffff;
+	font-size: 24rpx;
+	padding: 12rpx 32rpx;
+	border-radius: 30rpx;
+	box-shadow: 0 4rpx 12rpx rgba(255, 77, 79, 0.3);
+}
+/* 按钮：已参加态（灰色） */
+.btn-joined {
+	background: #ffffff;
+	color: #bbbbbb;
+	font-size: 24rpx;
+	padding: 10rpx 30rpx;
+	border-radius: 30rpx;
+	border: 2rpx solid #e8e8e8;
+}
+.load-more {
+	text-align: center;
+	font-size: 24rpx;
+	color: #ccc;
+	padding: 40rpx 0;
+}
+/* 空状态布局 */
+.empty-box {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding-top: 260rpx;
+	color: #bbbbbb;
+}
+.empty-visual {
+	font-size: 100rpx;
+	margin-bottom: 20rpx;
+	opacity: 0.6;
+}
+

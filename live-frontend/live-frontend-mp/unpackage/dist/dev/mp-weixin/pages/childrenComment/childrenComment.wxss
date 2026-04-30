@@ -1,0 +1,62 @@
+
+page {
+	background-color: #ffffff;
+}
+.comment-detail-root {
+	padding-bottom: 120rpx; /* 为底部发布栏留出空间 */
+}
+
+/* 主评论背景稍微加深一点区分 */
+.main-comment-section {
+	background-color: #ffffff;
+	padding-bottom: 20rpx;
+}
+
+/* 优雅的分割线样式 */
+.comment-divider {
+	height: 80rpx;
+	background-color: #f8f9fb;
+	display: flex;
+	align-items: center;
+	padding: 0 30rpx;
+	border-top: 1rpx solid #eee;
+	border-bottom: 1rpx solid #eee;
+}
+.divider-text {
+	font-size: 26rpx;
+	color: #666;
+	font-weight: bold;
+}
+.reply-list-section {
+	padding: 0 10rpx;
+}
+
+/* 加载状态文字 */
+.load-status {
+	text-align: center;
+	padding: 40rpx 0;
+	font-size: 24rpx;
+	color: #bbb;
+}
+
+/* 空回复状态 */
+.empty-reply {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	padding-top: 100rpx;
+	color: #ccc;
+}
+.empty-icon {
+	font-size: 80rpx;
+	margin-bottom: 20rpx;
+	opacity: 0.5;
+}
+
+/* 底部安全区占位 */
+.safe-bottom-holder {
+	height: env(safe-area-inset-bottom);
+	width: 100%;
+}
+

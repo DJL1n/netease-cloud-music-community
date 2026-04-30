@@ -1,0 +1,77 @@
+
+page {
+	height: 100%;
+	background-color: #fff;
+}
+.detail-container {
+	display: flex;
+	flex-direction: column;
+	height: 100vh;
+}
+.detail-root {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	overflow: hidden; /* 防止外层容器溢出 */
+}
+
+/* Tab 样式优化 */
+.tab-section {
+	background-color: #fff;
+	border-bottom: 1rpx solid #f5f5f5;
+	margin-top: 10rpx;
+}
+.tab-nav-bar {
+	display: flex;
+	height: 90rpx;
+	align-items: center;
+	padding: 0 40rpx;
+}
+.tab-item {
+	flex: 1;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	position: relative;
+	height: 100%;
+	color: #999;
+	transition: all 0.2s;
+}
+.tab-item.active {
+	color: #333;
+	font-weight: bold;
+}
+.tab-label {
+	font-size: 30rpx;
+}
+.tab-count {
+	font-size: 22rpx;
+	margin-left: 6rpx;
+	color: #bbb;
+}
+.active .tab-count {
+	color: #f6423d;
+}
+.tab-line {
+	position: absolute;
+	bottom: 0;
+	width: 40rpx;
+	height: 6rpx;
+	background-color: #f6423d;
+	border-radius: 3rpx;
+}
+
+/* 内容区 */
+.content-swiper {
+	flex: 1;
+}
+.sub-scroll-view {
+	height: 100%;
+}
+.load-status {
+	padding: 40rpx 0;
+	text-align: center;
+	font-size: 24rpx;
+	color: #ccc;
+}
+

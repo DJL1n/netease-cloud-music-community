@@ -1,0 +1,79 @@
+
+page.data-v-24ebdde6 {
+	height: 100%;
+	background-color: #f8f8f8;
+}
+.message-container.data-v-24ebdde6 {
+	display: flex;
+	flex-direction: column;
+	height: 100vh;
+}
+
+/* Tab 样式 */
+.tab-header.data-v-24ebdde6 {
+	background-color: #fff;
+	border-bottom: 1rpx solid #eeeeee;
+}
+.tab-nav-list.data-v-24ebdde6 {
+	display: flex;
+	height: 100rpx;
+	justify-content: space-around;
+	align-items: center;
+}
+.tab-nav-item.data-v-24ebdde6 {
+	position: relative;
+	padding: 20rpx 0;
+	color: #999;
+	transition: all 0.2s;
+}
+.tab-nav-item.active.data-v-24ebdde6 {
+	color: #333;
+	font-weight: bold;
+}
+.tab-text.data-v-24ebdde6 {
+	font-size: 30rpx;
+}
+
+/* 气泡样式优化 */
+.badge.data-v-24ebdde6 {
+	position: absolute;
+	top: 10rpx;
+	right: -24rpx;
+	background-color: #f6423d;
+	color: #ffffff;
+	font-size: 20rpx;
+	min-width: 32rpx;
+	height: 32rpx;
+	line-height: 32rpx;
+	text-align: center;
+	border-radius: 16rpx;
+	padding: 0 6rpx;
+	-webkit-transform: scale(0.9);
+	        transform: scale(0.9);
+}
+.active-line.data-v-24ebdde6 {
+	position: absolute;
+	bottom: 0;
+	left: 50%;
+	-webkit-transform: translateX(-50%);
+	        transform: translateX(-50%);
+	width: 40rpx;
+	height: 4rpx;
+	background-color: #f6423d;
+	border-radius: 2rpx;
+}
+
+/* 内容区 */
+.swiper-content.data-v-24ebdde6 {
+	flex: 1;
+}
+.scroll-wrapper.data-v-24ebdde6 {
+	height: 100%;
+}
+.status-bar.data-v-24ebdde6 {
+	padding: 40rpx;
+	text-align: center;
+	font-size: 24rpx;
+	color: #ccc;
+}
+
